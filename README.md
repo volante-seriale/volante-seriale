@@ -1,16 +1,17 @@
-## Hi there 👋
+## Welcome to my profile 👋
+I'm an High school student am still learning and studying basics. I'm drove by curiosity and passion, both born thanks to the need of understanding how videogames work and how to create my owns.
 
-<!--
-**volante-seriale/volante-seriale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📁 Projects
+As a newbie I tried to create an easy and simple discord bot
 
-Here are some ideas to get you started:
+- 🤖 [Bot Sign-Up](https://github.com/volante-seriale/bot_sign_up) - Discord bot for single event handling (Globally)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Personal Skills
+
+### Web developing
+- HTML - CSS - Bootstrap -> Decent
+- Basic JavaScript -> Basics
+
+### Coding
+- C# -> Decent
+- Pyhton -> Basics
